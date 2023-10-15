@@ -4,7 +4,7 @@
 * [Mockup Figma](https://www.figma.com/file/VZtNhN6fA14bdWuI54KPAR/Figma-basics?type=design&node-id=504%3A10&mode=design&t=y7jnef7K9RCuEhz9-1)
 
 ### Backlog
-
+[Backlog](https://github.com/users/smguevaram/projects/2)
 ## Sprint 1
 
 ## Sprint 2
