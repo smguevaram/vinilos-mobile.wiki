@@ -4,6 +4,7 @@
 * [Listado Historias de usuario vinilos](https://github.com/smguevaram/vinilos-mobile/wiki/Listado-Historias-de-usuario-vinilos)
 * [Mockup Figma](https://www.figma.com/file/VZtNhN6fA14bdWuI54KPAR/Figma-basics?type=design&node-id=504%3A10&mode=design&t=y7jnef7K9RCuEhz9-1)
 * [Video reunion](https://drive.google.com/file/d/1hNam9FEy8XMI_aGgR-nVVuNygy9_4kJQ/view?usp=sharing)
+* [Video reunion 2](https://drive.google.com/file/d/1P-sTGZOxQIv97HefLNVeV70NlZfcSUnh/view?usp=share_link)
 
 ### Backlog
 [Backlog](https://github.com/users/smguevaram/projects/2)
