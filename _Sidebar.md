@@ -5,7 +5,7 @@
 
 #### Sprint 1
 
-##### Arquitectura
+* [Arquitectura](https://github.com/smguevaram/vinilos-mobile/wiki/Arquitectura)
 ----------
 
 #### Sprint 2
