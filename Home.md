@@ -14,6 +14,20 @@
 
 * [Reunion](https://drive.google.com/file/d/1F7cAlu1DBZiqdQ3pSlZoDm_S0OrzSxnE/view?usp=drive_link)
 
+### Arquitectura
+
+#### Diagrama de paquetes
+
+![paquetes drawio](https://github.com/smguevaram/vinilos-mobile/assets/123912813/3c76d30e-e7df-47a6-bc9b-9de5a905bc25)
+
+#### Diagrama de componentes
+
+![componentes drawio](https://github.com/smguevaram/vinilos-mobile/assets/123912813/fbcb7df7-0e06-491f-a267-4bb0f266baa4)
+
+#### Diagrama de clases
+
+![clases drawio](https://github.com/smguevaram/vinilos-mobile/assets/123912813/8a3146ca-a3f2-430b-94a4-a0f6b71cdf11)
+
 ## Sprint 2
 
 ## Sprint 3
