@@ -16,7 +16,7 @@
 
 ### Arquitectura
 
-Ver arquitectura: [Link](https://drive.google.com/file/d/1sVCWx4KsRa-DC5C0_bKmaPFq8zLK2ehV/view?usp=sharing)
+Ver arquitectura: [Link](https://github.com/smguevaram/vinilos-mobile/wiki/Arquitectura)
 
 ## Sprint 2
 
