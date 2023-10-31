@@ -14,6 +14,10 @@
 
 * [Reunion](https://drive.google.com/file/d/1F7cAlu1DBZiqdQ3pSlZoDm_S0OrzSxnE/view?usp=drive_link)
 
+### Semana 2
+
+* [Reunion](https://drive.google.com/file/d/1VMV4kkEzRxv65clOBdDq42mgFQDadGWT/view?usp=drive_link)
+
 ### Arquitectura
 
 Ver arquitectura: [Link](https://github.com/smguevaram/vinilos-mobile/wiki/Arquitectura)
