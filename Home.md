@@ -22,7 +22,9 @@
 * Ver aqui documento de estrategia de pruebas
 * Visualizar pruebas manuales
 
-### Arquitectura
+#### Retrospectiva
+
+#### Arquitectura
 
 Ver arquitectura: [Link](https://github.com/smguevaram/vinilos-mobile/wiki/Arquitectura)
 
