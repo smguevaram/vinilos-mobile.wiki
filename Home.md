@@ -32,7 +32,7 @@ Ver arquitectura: [Link](https://github.com/smguevaram/vinilos-mobile/wiki/Arqui
 
 ### Apk Vinyls_Jetpack_Application
 
-(descargar Vinyls_Jetpack_Application-v1.0-1.apk) [https://uniandes-my.sharepoint.com/:u:/g/personal/ca_castillo2_uniandes_edu_co/EdT_16SkTZVFhuauuR80r3cB74jvEizO-X16dhPvuT-fAw?e=39UkDk]
+[descargar Vinyls_Jetpack_Application-v1.0-1.apk] (https://uniandes-my.sharepoint.com/:u:/g/personal/ca_castillo2_uniandes_edu_co/EdT_16SkTZVFhuauuR80r3cB74jvEizO-X16dhPvuT-fAw?e=39UkDk)
 
 
 ## Sprint 2
