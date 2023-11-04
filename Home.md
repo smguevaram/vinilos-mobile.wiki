@@ -12,7 +12,7 @@
 
 ### Semana 1
 
-* [Reunion](https://drive.google.com/file/d/1F7cAlu1DBZiqdQ3pSlZoDm_S0OrzSxnE/view?usp=drive_link)
+[Reunion](https://drive.google.com/file/d/1F7cAlu1DBZiqdQ3pSlZoDm_S0OrzSxnE/view?usp=drive_link)
 
 ### Semana 2
 
