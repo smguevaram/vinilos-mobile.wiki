@@ -24,7 +24,7 @@
 
 #### Retrospectiva
 
-Ver retrospectiva
+Ver retrospectiva: [Link](https://miro.com/app/board/uXjVNXWHT5c=/?share_link_id=769231964709)
 
 #### Arquitectura
 
