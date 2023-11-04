@@ -24,6 +24,8 @@
 
 #### Retrospectiva
 
+Ver retrospectiva
+
 #### Arquitectura
 
 Ver arquitectura: [Link](https://github.com/smguevaram/vinilos-mobile/wiki/Arquitectura)
