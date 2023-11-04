@@ -18,7 +18,7 @@
 
 [Reunion](https://drive.google.com/file/d/1VMV4kkEzRxv65clOBdDq42mgFQDadGWT/view?usp=drive_link)
 
-Estrategia de pruebas:
+#### Estrategia de pruebas:
 * Ver aqui documento de estrategia de pruebas
 * Visualizar pruebas manuales
 
