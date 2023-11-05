@@ -20,7 +20,7 @@
 
 #### Estrategia de pruebas:
 * Ver aqui documento de estrategia de pruebas
-* Visualizar pruebas manuales
+* [Visualizar pruebas manuales](https://drive.google.com/file/d/1apRap-OM15ayCoYIzBqG4IOGwAJPd0Ci/view?usp=drive_link)
 
 #### Retrospectiva
 
