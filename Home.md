@@ -34,6 +34,10 @@ Ver arquitectura: [Link](https://github.com/smguevaram/vinilos-mobile/wiki/Arqui
 
 [descargar Vinyls_Jetpack_Application-v1.0-1.apk](https://uniandes-my.sharepoint.com/:u:/g/personal/ca_castillo2_uniandes_edu_co/EdT_16SkTZVFhuauuR80r3cB74jvEizO-X16dhPvuT-fAw?e=39UkDk)
 
+#### Video de pruebas funcionales resultado de la estrategia de pruebas
+
+[Test Manual](https://drive.google.com/file/d/1apRap-OM15ayCoYIzBqG4IOGwAJPd0Ci/view?usp=drive_link)
+
 
 ## Sprint 2
 
