@@ -19,7 +19,7 @@
 [Reunion](https://drive.google.com/file/d/1VMV4kkEzRxv65clOBdDq42mgFQDadGWT/view?usp=drive_link)
 
 #### Estrategia de pruebas:
-* Ver aqui documento de estrategia de pruebas
+* [Ver aqui documento de estrategia de pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/m_caceresa23_uniandes_edu_co/EYngCDOKORtJjC9WTifrQlwB9HwMRIp-3GcMLCIBOzb1iA?e=qMVlzj)
 * [Visualizar pruebas manuales](https://drive.google.com/file/d/1apRap-OM15ayCoYIzBqG4IOGwAJPd0Ci/view?usp=drive_link)
 
 #### Retrospectiva
