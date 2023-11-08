@@ -1,11 +1,11 @@
 ## Diagrama de paquetes
 
-![paquetes drawio](https://github.com/smguevaram/vinilos-mobile/assets/123912813/8d863835-63d5-4b01-9b00-37f7a398a894)
+<img width="406" alt="image" src="https://github.com/smguevaram/vinilos-mobile/assets/123912813/089f3e84-97c6-4fc4-bb32-0cb6f381eb14">
 
 ## Diagrama de componentes
 
-![componentes drawio](https://github.com/smguevaram/vinilos-mobile/assets/123912813/02956090-162d-4e0d-939c-f2dd2ee5717e)
+<img width="809" alt="image" src="https://github.com/smguevaram/vinilos-mobile/assets/123912813/331fe769-9c7e-4f1a-bb98-7eacd5562bae">
 
 ## Diagrama de clases
 
-![clases drawio](https://github.com/smguevaram/vinilos-mobile/assets/123912813/0d83e54f-b01c-4006-b7c7-742c542fffe3)
+<img width="509" alt="image" src="https://github.com/smguevaram/vinilos-mobile/assets/123912813/1c964f24-53ff-4ce5-bfec-a0d21a72df82">
