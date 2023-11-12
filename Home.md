@@ -41,4 +41,8 @@ Ver arquitectura: [Link](https://github.com/smguevaram/vinilos-mobile/wiki/Arqui
 
 ## Sprint 2
 
+### Semana 1
+
+[Reunion](https://drive.google.com/file/d/1TxfRcRhXqKiuo2LcfRU4wNUzzS639Zkb/view?usp=drive_link)
+
 ## Sprint 3
