@@ -45,4 +45,8 @@ Ver arquitectura: [Link](https://github.com/smguevaram/vinilos-mobile/wiki/Arqui
 
 [Reunion](https://drive.google.com/file/d/1TxfRcRhXqKiuo2LcfRU4wNUzzS639Zkb/view?usp=drive_link)
 
+#### Retrospectiva
+
+Ver retrospectiva: [Link](https://miro.com/app/board/uXjVNXWHT5c=/?share_link_id=769231964709)
+
 ## Sprint 3
