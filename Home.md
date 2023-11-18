@@ -49,4 +49,13 @@ Ver arquitectura: [Link](https://github.com/smguevaram/vinilos-mobile/wiki/Arqui
 
 Ver retrospectiva: [Link](https://miro.com/app/board/uXjVNXWHT5c=/?share_link_id=769231964709)
 
+#### Micro-optimizaciones realizadas
+
+Se solucionaron las siguientes mejoras de performance en este [PR](https://github.com/smguevaram/vinilos-mobile/pull/88).
+
+<img width="218" alt="image" src="https://github.com/smguevaram/vinilos-mobile/assets/123912813/7e49b831-578e-4970-89ec-60714c1b5a9c">
+
+<img width="609" alt="image" src="https://github.com/smguevaram/vinilos-mobile/assets/123912813/a2dd7f37-afc1-4f4c-8d6d-34b823819e0e">
+
+
 ## Sprint 3
