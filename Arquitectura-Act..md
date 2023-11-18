@@ -1,6 +1,6 @@
 ## Diagrama de paquetes
 
-<img width="406" alt="image" src="https://github.com/smguevaram/vinilos-mobile/assets/123912813/089f3e84-97c6-4fc4-bb32-0cb6f381eb14">
+![image](https://github.com/smguevaram/vinilos-mobile/assets/16739542/5f07f830-8428-4a67-a883-650d6736d6c3)
 
 ## Diagrama de componentes
 
