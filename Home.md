@@ -57,5 +57,9 @@ Se realizaron las siguientes mejoras de performance en este [PR](https://github.
 
 <img width="609" alt="image" src="https://github.com/smguevaram/vinilos-mobile/assets/123912813/a2dd7f37-afc1-4f4c-8d6d-34b823819e0e">
 
+#### Arquitectura Actualizada
+
+[Arquitectura](https://github.com/smguevaram/vinilos-mobile/wiki/Arquitectura-Act.)
+
 
 ## Sprint 3
