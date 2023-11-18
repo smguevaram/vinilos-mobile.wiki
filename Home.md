@@ -49,7 +49,7 @@ Ver arquitectura: [Link](https://github.com/smguevaram/vinilos-mobile/wiki/Arqui
 
 Ver retrospectiva: [Link](https://miro.com/app/board/uXjVNXWHT5c=/?share_link_id=769231964709)
 
-#### Micro-optimizaciones realizadas
+#### Micro-optimizaciones realizadas
 
 Se solucionaron las siguientes mejoras de performance en este [PR](https://github.com/smguevaram/vinilos-mobile/pull/88).
 
