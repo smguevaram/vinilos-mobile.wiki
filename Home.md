@@ -61,5 +61,9 @@ Se realizaron las siguientes mejoras de performance en este [PR](https://github.
 
 [Arquitectura](https://github.com/smguevaram/vinilos-mobile/wiki/Arquitectura-Act.)
 
+### Semana 2
+
+[Reunion](https://drive.google.com/file/d/1oPN5JyDSCx9p-4qK8XTZSL_9Q5x0Wh9B/view?usp=drive_link)
+
 
 ## Sprint 3
