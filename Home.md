@@ -65,5 +65,8 @@ Se realizaron las siguientes mejoras de performance en este [PR](https://github.
 
 [Reunion](https://drive.google.com/file/d/1oPN5JyDSCx9p-4qK8XTZSL_9Q5x0Wh9B/view?usp=drive_link)
 
+#### Estrategia de pruebas:
+* [Ver aqui documento de estrategia de pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/m_caceresa23_uniandes_edu_co/EU8ZJUpz3dVDvvISb5W8nxEBd_EeznMXAx52pJ_OqRd9tg)
+
 
 ## Sprint 3
