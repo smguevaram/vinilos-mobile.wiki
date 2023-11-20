@@ -45,6 +45,14 @@ Ver arquitectura: [Link](https://github.com/smguevaram/vinilos-mobile/wiki/Arqui
 
 [Reunion](https://drive.google.com/file/d/1TxfRcRhXqKiuo2LcfRU4wNUzzS639Zkb/view?usp=drive_link)
 
+#### Reflexión y grafica de estimación iteración 1
+
+Para la interacción 1 teníamos 9 puntos de historias de usuario por desarrollar, comprendidos en 3 historias de usuario de listar álbumes, artistas y coleccionistas. Inicialmente empezamos tiempo después al programado con el desarrollo de las respectivas historias y nuestro avance a lo largo de la primera semana no fue el esperado, ya que estuvimos puliendo un poco arquitectura a utilizar y como equipo teníamos ciertas falencias manejando kotlin y adaptándonos al lenguaje. Para la segunda semana de la interacción, nuestra velocidad mejoro, sin embargo, tuvimos que dedicar mas tiempo del establecido, ya que se habían acumulado algunas tareas debido a la falta de experiencia en el desarrollo móvil por parte del equipo. Como Equipo establecimos ser mas estrictos con el seguimiento de las tareas y levantar la mano cuando sea necesario con el fin de solventar en el menor tiempo posible los diferentes obstáculos que no permiten el desarrollo del proyecto fluya de la manera esperada.
+
+![image](https://github.com/smguevaram/vinilos-mobile/assets/124002572/8a7a40eb-edf6-44b6-befa-df17a5c791d9)
+
+
+
 #### Retrospectiva
 
 Ver retrospectiva: [Link](https://miro.com/app/board/uXjVNXWHT5c=/?share_link_id=769231964709)
