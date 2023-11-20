@@ -80,6 +80,9 @@ Se incluye en uso de corutinas en el siguiente [PR](https://github.com/smguevara
 #### Estrategia de pruebas:
 * [Ver aqui documento de estrategia de pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/m_caceresa23_uniandes_edu_co/EU8ZJUpz3dVDvvISb5W8nxEBd_EeznMXAx52pJ_OqRd9tg)
 
+#### Perfilamiento de la aplicación:
+* [Ver aqui documento de perfilamiento](https://uniandes-my.sharepoint.com/:w:/g/personal/m_caceresa23_uniandes_edu_co/EU8ZJUpz3dVDvvISb5W8nxEBd_EeznMXAx52pJ_OqRd9tg)
+
 #### Apk Vinyls_Jetpack_Application
 * [Apk Vinilos 2.0](https://drive.google.com/file/d/14QH884k9z52pbPnR1-928bT4Or1tfuW0/view?usp=drive_link)
 
