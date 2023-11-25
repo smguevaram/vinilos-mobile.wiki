@@ -93,9 +93,11 @@ Se incluye en uso de corutinas en el siguiente [PR](https://github.com/smguevara
 
 ##### Test de accesibilidad con app externa
 
+El test de accesibilidad con app externa se encuentra en el siguiente [enlace](https://uniandes-my.sharepoint.com/:v:/g/personal/sm_guevaram1_uniandes_edu_co/EXkDSO0Ij9pAsdxwsEGiThsBdw5Qlo1hMI0xvEVmfxTNiA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1FbWFpbCIsInJlZmVycmFsQXBwUGxhdGZvcm0iOiJXZWIiLCJyZWZlcnJhbE1vZGUiOiJ2aWV3In19&e=aO9Nqe). No se encontraron oportunidades de mejora al ejecutar esta app.
 
 ##### Test con TalkBack
 
+El test con TalckBack se encuentra en el siguiente [enlace](https://uniandes-my.sharepoint.com/:v:/g/personal/sm_guevaram1_uniandes_edu_co/EYQJHpfihJ5HlnPcvSbf6qoBaphIC6rgFNNMQWIa-huU_Q?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1FbWFpbCIsInJlZmVycmFsQXBwUGxhdGZvcm0iOiJXZWIiLCJyZWZlcnJhbE1vZGUiOiJ2aWV3In19&e=1hwXFU). No se encontraron oportunidades de mejora al ejecutar esta app.
 
 ##### Lint
 
