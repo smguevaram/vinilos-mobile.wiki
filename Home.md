@@ -88,3 +88,18 @@ Se incluye en uso de corutinas en el siguiente [PR](https://github.com/smguevara
 
 
 ## Sprint 3
+
+#### Accesibilidad
+
+##### Test de accesibilidad con app externa
+
+
+##### Test con TalkBack
+
+
+##### Lint
+
+Se encontró solo un warning solucionado en este [PR](https://github.com/smguevaram/vinilos-mobile/pull/92).
+
+<img width="647" alt="image" src="https://github.com/smguevaram/vinilos-mobile/assets/123912813/e7dc87db-9030-46cc-b63c-f97a39f0be81">
+
