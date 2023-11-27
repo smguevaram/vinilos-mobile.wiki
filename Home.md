@@ -89,6 +89,10 @@ Se incluye en uso de corutinas en el siguiente [PR](https://github.com/smguevara
 
 ## Sprint 3
 
+### Semana 1
+
+[Reunion](https://drive.google.com/file/d/1_K0Sw-CwWL5iYH1ZqTCD84qCC_vgMk4-/view?usp=drive_link)
+
 #### Accesibilidad
 
 ##### Test de accesibilidad con app externa
