@@ -114,3 +114,6 @@ Se encontró solo un warning solucionado en este [PR](https://github.com/smgueva
 #### Estrategia de pruebas:
 * [Ver aqui documento de estrategia de pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/m_caceresa23_uniandes_edu_co/EfIi5JQeYPlHskfNPyGTGHAB4ugnZyH7rWPT9eUaXDIJvg)
 
+#### Perfilamiento de la aplicación:
+* [Ver aqui documento de perfilamiento](https://uniandes-my.sharepoint.com/:w:/g/personal/m_caceresa23_uniandes_edu_co/EY4ukyIne5ZAs59Y0H_sULMBevWyQbK5RSV_Rt72cuyimg)
+
