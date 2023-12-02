@@ -117,3 +117,5 @@ Se encontró solo un warning solucionado en este [PR](https://github.com/smgueva
 #### Perfilamiento de la aplicación:
 * [Ver aqui documento de perfilamiento](https://uniandes-my.sharepoint.com/:w:/g/personal/m_caceresa23_uniandes_edu_co/EY4ukyIne5ZAs59Y0H_sULMBevWyQbK5RSV_Rt72cuyimg)
 
+#### APK 
+[Vinyls_Jetpack_Application-v3.0.0.apk](https://uniandes-my.sharepoint.com/:u:/g/personal/ca_castillo2_uniandes_edu_co/EexMCEavahtOub-HpHjaCbMB1X6MoYgOTkaOU859ZRD_VA?e=o6dBBy)
