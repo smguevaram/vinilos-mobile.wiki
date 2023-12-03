@@ -129,4 +129,9 @@ Se encontró solo un warning solucionado en este [PR](https://github.com/smgueva
 
 ### Reflexion gráfica y estimacion
 
+En la segunda iteración del proyecto, abordamos el desarrollo de tres historias de usuario clave: HU09 "Comentar un álbum", HU07 "Crear un álbum" y HU06 "Consultar información detallada de un coleccionista". Inicialmente, teníamos una estimación de 9 puntos de historias de usuario para completar en un sprint de 10 días. Sin embargo, enfrentamos algunos desafíos notables en nuestro progreso. Durante los primeros días, experimentamos una ligera discrepancia entre nuestras estimaciones ideales y el trabajo real realizado, con un aumento en la complejidad observado en la segunda jornada.
+
+A lo largo de la iteración, se mantuvo una tendencia constante de reducción en los puntos reales, evidenciando una mejora en la velocidad del equipo. Sin embargo, en el día 9, experimentamos un punto de quiebre inesperado con la incapacidad de completar completamente la última historia de usuario, HU09. Este contratiempo resalta la importancia de mantener una gestión efectiva del tiempo y abordar los problemas acumulativos que pueden surgir debido a la inexperiencia en el desarrollo móvil.
+
+La reflexión sobre esta iteración destaca la necesidad de ser más proactivos en el seguimiento de tareas y la prontitud para abordar cualquier obstáculo que pueda surgir. A pesar de los desafíos, nuestro equipo está comprometido con la mejora continua y la implementación de prácticas más estrictas para garantizar que el desarrollo del proyecto fluya de manera eficiente y cumpla con las expectativas establecidas.
 ![image](https://github.com/smguevaram/vinilos-mobile/assets/16739542/4be50ef5-6ebb-4466-9001-d23cd1d46f1f)
