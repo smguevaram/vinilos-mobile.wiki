@@ -110,6 +110,7 @@ Se encontró solo un warning solucionado en este [PR](https://github.com/smgueva
 <img width="647" alt="image" src="https://github.com/smguevaram/vinilos-mobile/assets/123912813/e7dc87db-9030-46cc-b63c-f97a39f0be81">
 
 ### Semana 2
+[Reunion](https://drive.google.com/file/d/1UiIeQc_bfQ8FDDvjJoOuZl6dLbc3283j/view?usp=drivesdk)
 
 #### Estrategia de pruebas:
 * [Ver aqui documento de estrategia de pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/m_caceresa23_uniandes_edu_co/EfIi5JQeYPlHskfNPyGTGHAB4ugnZyH7rWPT9eUaXDIJvg)
