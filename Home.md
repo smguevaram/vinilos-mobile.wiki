@@ -126,3 +126,7 @@ Se encontró solo un warning solucionado en este [PR](https://github.com/smgueva
 
 #### APK 
 [Vinyls_Jetpack_Application-v3.0.0.apk](https://uniandes-my.sharepoint.com/:u:/g/personal/ca_castillo2_uniandes_edu_co/EexMCEavahtOub-HpHjaCbMB1X6MoYgOTkaOU859ZRD_VA?e=o6dBBy)
+
+### Reflexion gráfica y estimacion
+
+![image](https://github.com/smguevaram/vinilos-mobile/assets/16739542/4be50ef5-6ebb-4466-9001-d23cd1d46f1f)
