@@ -93,6 +93,11 @@ Se incluye en uso de corutinas en el siguiente [PR](https://github.com/smguevara
 
 [Reunion](https://drive.google.com/file/d/1_K0Sw-CwWL5iYH1ZqTCD84qCC_vgMk4-/view?usp=drive_link)
 
+#### Retrospectiva
+
+Ver retrospectiva: [Link](https://miro.com/app/board/uXjVNXWHT5c=/?share_link_id=744208752286)
+
+
 #### Accesibilidad
 
 ##### Test de accesibilidad con app externa
